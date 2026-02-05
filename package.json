@@ -1,0 +1,15 @@
+{
+  "name": "webcluster",
+  "version": "0.0.0",
+  "description": "Sample code used with web cluster excercises",
+  "license": "ISC",
+  "author": "Matt Petersen",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "just": "^0.1.8"
+  }
+}

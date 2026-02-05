@@ -1,0 +1,10 @@
+services:
+  db:
+    container_name: db
+    image: mysql
+    restart: always
+    network_mode: host
+    environment:
+      MYSQL_ROOT_PASSWORD: example
+      MYSQL_USER: user
+      MYSQL_PASSWORD: password
